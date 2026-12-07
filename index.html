@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kids Learning</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: purple;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🌈 Kids Learning World</h1>
+
+    <p>Welcome, little learners!</p>
+
+    <h2>Let's Learn Mathematics</h2>
+
+    <h3>What is 5 + 3?</h3>
+
+    <input type="number" id="answer">
+
+    <button onclick="checkAnswer()">
+        Check Answer
+    </button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function checkAnswer() {
+            let answer = document.getElementById("answer").value;
+
+            if (answer === "8") {
+                document.getElementById("result").innerHTML =
+                    "🎉 Well done!";
+            } else {
+                document.getElementById("result").innerHTML =
+                    "😊 Try again!";
+            }
+        }
+    </script>
+
+</body>
+</html>
